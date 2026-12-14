@@ -6,7 +6,7 @@
     "version": "0.0.6",
     "attributes": {
         "Category": "Dataset",
-        "Hub": "DDOE",
+        "Hub": "Dataloop",
         "Provider": "FID move",
         "Media Type": "LiDAR",
         "Annotation Type": [
